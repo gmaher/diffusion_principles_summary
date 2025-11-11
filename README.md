@@ -1,4 +1,6 @@
-# Principles of Diffusion Models
+# Principles of Diffusion Models Summary
+
+This is an AI generated chapter-by-chapter summary of the recent text [Principles of Diffusion Models](https://www.arxiv.org/abs/2510.21890) by Chieh-Hsin Lai, Yang Song, Dongjun Kim, Yuki Mitsufuji and Stefano Ermon.
 
 # Part A (ch1): Deep Generative Modeling
 
